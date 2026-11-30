@@ -3,8 +3,6 @@
 **DIS9087 · Dispositivos Periféricos y Plataformas para la Interacción Digital**
 Semestre 2026-2 · Escuela de Diseño UDP · Docente: Felipe Roa · Ayudante: Santiago Gaete
 
-El curso fue un panorama de las tecnologías disponibles hoy para diseñar interacción: visión computacional, video, sonido, sensores, web e IA. El objetivo no era dominar cada una, sino conocerlas lo suficiente para saber que existen, entender qué permiten y poder recurrir a ellas más adelante. Se recorrieron a través de los sentidos (vista, tiempo, oído y tacto), y cada encargo terminó como una plataforma publicada y documentada en GitHub. El examen reúne todo en un portafolio personal. En total hubo 13 sesiones, 7 tareas, 2 invitados y un examen.
-
 ## Síntesis
 
 | Fase | Eje | Tecnologías aplicadas en encargos | Tecnologías revisadas en clase | Encargo |
@@ -35,12 +33,6 @@ El curso fue un panorama de las tecnologías disponibles hoy para diseñar inter
 | 11 | 29 oct | Presentación de la T06. MQTT y sensado táctil | **T07 · Tacto:** el teléfono como control táctil por MQTT de una experiencia audiovisual |
 | 12 | 5 nov | Trabajo en clase sobre la T07 | — |
 | 13 | 12 nov | Entrega de la T07 | **Examen:** portafolio personal |
-
-## Examen
-
-Portafolio web publicado en GitHub Pages, con landing de gráfica propia (integra componentes externos acreditados), página *About me* y una subpágina por proyecto: T03, T06, T07 y al menos 2 proyectos externos al curso. Se exige además el GitHub personal ordenado y un README con los conceptos técnicos explicados con código propio, más una reflexión del semestre escrita sin IA.
-
-Ponderación: gráfica 30% · narrativa 30% · web funcional 20% · repositorios 10% · README 10%.
 
 ## Competencias transversales
 
