@@ -7,13 +7,13 @@ Semestre 2026-2 · Escuela de Diseño UDP · Docente: Felipe Roa · Ayudante: Sa
 
 | Fase | Eje | Tecnologías aplicadas en encargos | Tecnologías revisadas en clase | Encargo |
 | - | - | - | - | - |
-| 1 | Percepción | — (análisis de sensores en objetos cotidianos) | sensores de temperatura, presión, luz y movimiento | T01 |
-| 2 | Vista | Python, OpenCV, MediaPipe (manos, rostro, postura), Git y GitHub | NumPy, pandas, Matplotlib, SciPy, PyTorch, TensorFlow, scikit-learn, Transformers; LLM y herramientas de IA de contexto acotado (NotebookLM, Consensus, Claude Cowork, Antigravity) | T02, T03 |
+| 1 | Percepción | — (análisis de sensores en objetos cotidianos) | sensores de temperatura, presión, luz y movimiento. Diferencia entre lecturas análogas y digitales | T01 |
+| 2 | Vista | Python, OpenCV, MediaPipe (manos, rostro, postura), Git y GitHub | NumPy, pandas, TensorFlow. LLM y herramientas de IA de contexto acotado (NotebookLM, Consensus, Claude Cowork, Antigravity) | T02, T03 |
 | 2 | Web | VS Code, HTML, CSS, JavaScript, MediaPipe y OpenCV en el navegador, GitHub Pages | servidor local (`py -m http.server`) | T03 |
-| 3 | Tiempo | Slit Scan (frames apilados en 3D, keyframes), editores de video (CapCut, Premiere, DaVinci Resolve) | — | T04 |
-| 4 | Oído | Sketch Tools (audioreactividad: amplitud, bandas de frecuencia, detección de golpes), Web Audio (síntesis, envolventes, filtros, reverb), herramienta *Oír la luz*, bancos de sonido libres (Freesound) | MIDI, LFO, API, TypeScript, Supabase, Stripe, Ko-fi, Figma Make (charla de Sketch); CLO3D y automatización en moda (charla de Matías Pezoa) | T05, T06 |
-| 5 | Tacto | MQTT y brokers (EMQX), sensores del teléfono (posición, multitouch, presión, giroscopio), herramienta *Tacto*, Node.js en modo local | sensado táctil capacitivo | T07 |
-| Cierre | Portafolio | GitHub Pages, librerías de componentes (21st.dev, Aceternity UI, Motion Primitives, Shaders), React y Tailwind en web sin framework | Three.js y WebGL (mesh3d), galerías de referencia (Designeer, save.design, Sitereel) | Examen |
+| 3 | Tiempo | Slit Scan (frames apilados en 3D, keyframes). | — | T04 |
+| 4 | Oído | Sketch Tools (audioreactividad: amplitud, bandas de frecuencia, detección de golpes), Web Audio (síntesis, envolventes, filtros, reverb), herramienta *Oír la luz*, bancos de sonido libres (Freesound) | MIDI, LFO, API, Supabase, Stripe, Ko-fi, Figma Make (charla de Sketch); CLO3D y automatización en moda (charla de Matías Pezoa) | T05, T06 |
+| 5 | Tacto | MQTT y brokers (EMQX), sensores del teléfono (posición, multitouch, presión, giroscopio), herramienta *Tacto*, Node.js en modo local | Protocolo MQTT. Sensores del celular: giroscopio, acelerómetro, magnómetro, cámara,  micrófono | T07 |
+| Cierre | Portafolio | GitHub Pages, librerías de componentes (21st.dev, Aceternity UI, Motion Primitives, Shaders), React y Tailwind en web sin framework | Three.js, galerías de referencia (Designeer, save.design, Sitereel) | Examen |
 
 ## Cronología
 
